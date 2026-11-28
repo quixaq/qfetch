@@ -114,9 +114,9 @@ checksum = "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
 
 [[package]]
 name = "getgpuname"
-version = "0.1.8"
+version = "0.1.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "54ccd9671e2bd24e144f6e84cf36e3d9a137d378793e54b1d63ab90ea3b56a9b"
+checksum = "fbadc636ebad85e5540ce1e28bdb93b722942f8a18f412a73ab7b21358160a29"
 dependencies = [
  "pci-ids-rs",
  "phf 0.13.1",
@@ -245,9 +245,9 @@ dependencies = [
 
 [[package]]
 name = "pci-ids-rs"
-version = "0.3.0"
+version = "1.2026.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5513f4921bd0989464724e6e761aa0be61ea8fa4b81ae4f2075869987eda8b09"
+checksum = "d0dfcce9fa0ee3cf72e1251633564eeb1fa72c8fbba78246f0d5171130475987"
 dependencies = [
  "nom",
  "phf 0.14.0",
